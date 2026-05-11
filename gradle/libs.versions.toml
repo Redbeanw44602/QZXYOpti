@@ -1,0 +1,14 @@
+[versions]
+agp = "9.0.0-alpha06"
+coreKtx = "1.18.0"
+appcompat = "1.7.1"
+xposed-api = "82"
+
+[libraries]
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+xposed-api = { module = "de.robv.android.xposed:api", version.ref = "xposed-api" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+
